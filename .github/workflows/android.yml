@@ -24,7 +24,7 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
         with:
-          tools: ''
+          packages: platform-tools
 
       - name: Prepare debug signing key
         run: |
