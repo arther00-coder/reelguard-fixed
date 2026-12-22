@@ -1,0 +1,6 @@
+{
+  "name": "ReelGuard",
+  "description": "A dark, privacy-first Android guard that stops endless Instagram Reels scrolling while keeping DM Reels playable until you scroll.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

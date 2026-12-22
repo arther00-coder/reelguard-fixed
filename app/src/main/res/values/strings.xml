@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ReelGuard</string>
+    <string name="accessibility_service_label">ReelGuard Instagram Shield</string>
+    <string name="accessibility_service_description">Detects Instagram Reels locally on your device to keep DM Reels playable until you scroll, and adds an intentional 1–10 minute timer for all other Reels. Zero data ever leaves your phone.</string>
+    <string name="cd_shield_logo">ReelGuard glowing blue shield emblem</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="nav_guard">Guard</string>
+    <string name="nav_rules">Rules</string>
+    <string name="nav_privacy">Privacy</string>
+    <string name="prompt_title">Are you sure?</string>
+    <string name="prompt_subtitle">You are opening Instagram Reels. Choose a strict 1–10 minute limit or leave now.</string>
+    <string name="prompt_leave_reels">Leave Reels</string>
+    <string name="prompt_start_timer">Allow for %1$d min</string>
+</resources>
